@@ -8,3 +8,5 @@ console.log(`computer `, computer.__proto__); //null
 
 
 console.log('working on main branch of git repo');
+
+console.log("This is my second branch"); //Object.prototype
